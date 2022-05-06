@@ -10,8 +10,9 @@
 - - 第二，是熟练使用HttpClint这个包进行Get请求。
 - - 第三，是因为高德对于个人开发这QPS限制是200，如果没有先过滤出启动事件，而是对于所有事件都进行接口调用，很容易抛出异常导致失败。
 - - 第四，掌握基于RichMapFunction自定义Map函数的方法，要在open中创建，close中关闭
-- - 第五，掌握基于异步流的MapFunction。
-- - 第六，掌握如何使用redis-cli查看中文。`redis-cli --raw`
+- - 第五，掌握如何使用redis-cli查看中文。`redis-cli --raw`
+- - 第六，掌握基于异步流的方式，自定义异步函数，大多数的数据库现在都支持异步操作。这可以极大的提高效率。
+
 
 ## 经验总结
 一、**NoSuchMethodError java.lang.Long redis.clients.jedis.Jedis.hset**
