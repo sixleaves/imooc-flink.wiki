@@ -1,4 +1,5 @@
-一、编写OsUserCntAppV1类中的ETL代码的完成清洗后，需要将数据写入Redis，但是报出如下错误: **NoSuchMethodError java.lang.Long redis.clients.jedis.Jedis.hset**
+一、**NoSuchMethodError java.lang.Long redis.clients.jedis.Jedis.hset**
+- 编写OsUserCntAppV1类中的ETL代码的完成清洗后，需要将数据写入Redis，但是报出如下错误: **NoSuchMethodError java.lang.Long redis.clients.jedis.Jedis.hset**
 
 1.1 分析:
 - 1.证明Flink在调用的时候找不到该方法。
